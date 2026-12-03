@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T08:57:58.842Z",
+  "syncedAt": "2026-12-03T11:29:34.126Z",
   "catalogRepository": "synopackageland/catalog",
   "mode": "archive-only",
   "pendingCategories": [
@@ -82,14 +82,9 @@
       "key": "synopackageland/Ovis",
       "name": "Ovis",
       "slug": "ovis"
-    },
-    {
-      "key": "synopackageland/T3Code",
-      "name": "T3Code",
-      "slug": "t3code"
     }
   ],
-  "pendingAnnouncements": 16,
+  "pendingAnnouncements": 15,
   "packages": [
     {
       "key": "synopackageland/SynoReclaim",
@@ -125,35 +120,35 @@
     },
     {
       "key": "synopackageland/SynoPkgOpenList",
-      "version": "4.2.9-0011",
+      "version": "4.2.10-0001",
       "name": "SynoPkgOpenList",
       "official": true,
       "category": "synopkgopenlist",
-      "notes": "- Improve installation reliability in Package Center"
+      "notes": "- Fix shared-folder selection during installation on older DSM versions and update OpenList with SharePoint library mounts and improved media scanning"
     },
     {
       "key": "synopackageland/SynoPkgFreshRSS",
-      "version": "1.30.4-0020",
+      "version": "1.31.0-0001",
       "name": "SynoPkgFreshRSS",
       "official": true,
       "category": "synopkgfreshrss",
-      "notes": "- Improve installation reliability in Package Center"
+      "notes": "- Update to FreshRSS 1.31.0 with security fixes and custom sorting for saved searches"
     },
     {
       "key": "synopackageland/SynoPkgAudiobookshelf",
-      "version": "2.38.0-0001",
+      "version": "2.38.0-0002",
       "name": "SynoPkgAudiobookshelf",
       "official": true,
       "category": "synopkgaudiobookshelf",
-      "notes": "- Update to Audiobookshelf 2.38.0 with library scan and access control fixes"
+      "notes": "- Fix the empty shared-folder list in the install wizard on DSM 7.2.1"
     },
     {
       "key": "synopackageland/SynoPkgJellyfin",
-      "version": "12.4-0012",
+      "version": "12.4-0013",
       "name": "SynoPkgJellyfin",
       "official": true,
       "category": "synopkgjellyfin",
-      "notes": "- Improve installation reliability in Package Center"
+      "notes": "- Fix the blank shared-folder list in the install wizard on DSM 7.2.1"
     },
     {
       "key": "synopackageland/SynoPkgConvertX",
@@ -165,11 +160,11 @@
     },
     {
       "key": "synopackageland/SynoPkgPaperlessNgx",
-      "version": "3.5.0-0001",
+      "version": "3.5.1-0001",
       "name": "SynoPkgPaperlessNgx",
       "official": true,
       "category": "synopkgpaperlessngx",
-      "notes": "- Update Paperless-ngx to 3.5.0 with manual workflow triggers, Markdown notes and background bulk edits"
+      "notes": "- Fix the empty shared-folder list in the install wizard on DSM 7.2.1 and update Paperless-ngx to 3.5.1"
     },
     {
       "key": "synopackageland/SynoPkgVaultwarden",
@@ -181,19 +176,19 @@
     },
     {
       "key": "synopackageland/SynoPkgNavidrome",
-      "version": "0.64.2-0022",
+      "version": "0.65.0-0001",
       "name": "SynoPkgNavidrome",
       "official": true,
       "category": "synopkgnavidrome",
-      "notes": "- Improve installation reliability in Package Center"
+      "notes": "- Fix the blank shared-folder list in the DSM 7.2.1 install wizard and update to Navidrome 0.65.0 with Subsonic API keys, playback improvements and security fixes"
     },
     {
       "key": "synopackageland/SynoPkgHomeAssistant",
-      "version": "2026.11.2-0001",
+      "version": "2026.12.0-0001",
       "name": "SynoPkgHomeAssistant",
       "official": true,
       "category": "synopkghomeassistant",
-      "notes": "- Update Home Assistant to 2026.11.2 with 38 new integrations and device fixes"
+      "notes": "- Update Home Assistant to 2026.12.0 with redesigned cover controls, an improved Energy dashboard and 15 new integrations"
     },
     {
       "key": "synopackageland/Magpie",
@@ -205,19 +200,11 @@
     },
     {
       "key": "synopackageland/Ovis",
-      "version": "0.5.4-0001",
+      "version": "0.5.13-0001",
       "name": "Ovis",
       "official": true,
       "category": "ovis",
-      "notes": "- Update to upstream Ovis 0.5.4: agent inbox, explained settings and a compiled server for remote PCs"
-    },
-    {
-      "key": "synopackageland/T3Code",
-      "version": "0.1.10-0002",
-      "name": "T3Code",
-      "official": true,
-      "category": "t3code",
-      "notes": "- Update to upstream T3 Code 0.1.10: reply to responses, custom themes, native thread resume"
+      "notes": "- Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls"
     }
   ],
   "multiRepoReviewNeeded": true
