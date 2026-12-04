@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T11:29:34.126Z",
+  "syncedAt": "2026-12-04T07:53:11.031Z",
   "catalogRepository": "synopackageland/catalog",
   "mode": "archive-only",
   "pendingCategories": [
@@ -104,11 +104,11 @@
     },
     {
       "key": "synopackageland/SynoPkgGopeed",
-      "version": "0.2.2-0116",
+      "version": "0.2.2-0117",
       "name": "Download Hub",
       "official": true,
       "category": "download-hub",
-      "notes": "- Updated to the latest UI kit and SDK; features are unchanged"
+      "notes": "- Fix the shared folder list in the installation wizard on DSM versions before 7.2.2"
     },
     {
       "key": "synopackageland/SynoMailPlusSetupAssistant",
@@ -120,11 +120,11 @@
     },
     {
       "key": "synopackageland/SynoPkgOpenList",
-      "version": "4.2.10-0001",
+      "version": "4.2.10-0002",
       "name": "SynoPkgOpenList",
       "official": true,
       "category": "synopkgopenlist",
-      "notes": "- Fix shared-folder selection during installation on older DSM versions and update OpenList with SharePoint library mounts and improved media scanning"
+      "notes": "- Fix an empty shared-folder list when installing or updating OpenList on DSM versions earlier than 7.2.2"
     },
     {
       "key": "synopackageland/SynoPkgFreshRSS",
@@ -136,19 +136,19 @@
     },
     {
       "key": "synopackageland/SynoPkgAudiobookshelf",
-      "version": "2.38.0-0002",
+      "version": "2.38.0-0003",
       "name": "SynoPkgAudiobookshelf",
       "official": true,
       "category": "synopkgaudiobookshelf",
-      "notes": "- Fix the empty shared-folder list in the install wizard on DSM 7.2.1"
+      "notes": "- Fix an empty shared folder list in the installation and upgrade wizards on DSM 7.2.1"
     },
     {
       "key": "synopackageland/SynoPkgJellyfin",
-      "version": "12.4-0013",
+      "version": "12.4-0014",
       "name": "SynoPkgJellyfin",
       "official": true,
       "category": "synopkgjellyfin",
-      "notes": "- Fix the blank shared-folder list in the install wizard on DSM 7.2.1"
+      "notes": "- Fix loading of the shared-folder list in the install and upgrade wizards on DSM versions earlier than 7.2.2"
     },
     {
       "key": "synopackageland/SynoPkgConvertX",
@@ -160,11 +160,11 @@
     },
     {
       "key": "synopackageland/SynoPkgPaperlessNgx",
-      "version": "3.5.1-0001",
+      "version": "3.5.1-0002",
       "name": "SynoPkgPaperlessNgx",
       "official": true,
       "category": "synopkgpaperlessngx",
-      "notes": "- Fix the empty shared-folder list in the install wizard on DSM 7.2.1 and update Paperless-ngx to 3.5.1"
+      "notes": "- Fix the shared-folder list failing to load in the installation and upgrade wizards on DSM versions earlier than 7.2.2"
     },
     {
       "key": "synopackageland/SynoPkgVaultwarden",
@@ -176,11 +176,11 @@
     },
     {
       "key": "synopackageland/SynoPkgNavidrome",
-      "version": "0.65.0-0001",
+      "version": "0.65.0-0002",
       "name": "SynoPkgNavidrome",
       "official": true,
       "category": "synopkgnavidrome",
-      "notes": "- Fix the blank shared-folder list in the DSM 7.2.1 install wizard and update to Navidrome 0.65.0 with Subsonic API keys, playback improvements and security fixes"
+      "notes": "- Fix the blank music shared-folder list in the install and upgrade wizards on DSM 7.2.1"
     },
     {
       "key": "synopackageland/SynoPkgHomeAssistant",
@@ -200,11 +200,11 @@
     },
     {
       "key": "synopackageland/Ovis",
-      "version": "0.5.13-0001",
+      "version": "0.5.13-0002",
       "name": "Ovis",
       "official": true,
       "category": "ovis",
-      "notes": "- Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls"
+      "notes": "- Restore the shared-folder list in the install wizard on DSM versions before 7.2.2"
     }
   ],
   "multiRepoReviewNeeded": true
