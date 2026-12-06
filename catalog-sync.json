@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T03:56:27.550Z",
+  "syncedAt": "2026-12-06T13:24:56.760Z",
   "catalogRepository": "synopackageland/catalog",
   "mode": "archive-only",
   "pendingCategories": [
@@ -17,6 +17,11 @@
       "key": "synopackageland/SynoPkgConnect",
       "name": "Connect",
       "slug": "connect"
+    },
+    {
+      "key": "synopackageland/SynoPkgConnectMobile",
+      "name": "SynoPkgConnectMobile",
+      "slug": "synopkgconnectmobile"
     },
     {
       "key": "synopackageland/SynoPkgGopeed",
@@ -84,7 +89,7 @@
       "slug": "ovis"
     }
   ],
-  "pendingAnnouncements": 15,
+  "pendingAnnouncements": 16,
   "packages": [
     {
       "key": "synopackageland/SynoReclaim",
@@ -96,11 +101,19 @@
     },
     {
       "key": "synopackageland/SynoPkgConnect",
-      "version": "0.1.0-0193",
+      "version": "0.1.0-0194",
       "name": "Connect",
       "official": true,
       "category": "connect",
-      "notes": "- Cloudflare: the own domain, Free link and temporary address no longer show an upload limit"
+      "notes": "- Connect keeps serving DSM and native app paths after local HTTPS certificate renewal or replacement, including self-signed and private-CA certificates. Existing own domains recover on upgrade\n- Connect now supports DSM 7.1.1 and later; the phone page and connection guide move to Syno Connect Mobile for DSM 7.2 and later\n- Install Syno Connect Mobile to use /m. Remove the old Home Screen icon and add /m again. You may need to add your NAS devices again"
+    },
+    {
+      "key": "synopackageland/SynoPkgConnectMobile",
+      "version": "0.1.0-0001",
+      "name": "SynoPkgConnectMobile",
+      "official": true,
+      "category": "synopkgconnectmobile",
+      "notes": "- On DSM 7.2 or later, open /m on your phone, scan a QR code or add the page to the Home Screen. If you use Connect, upgrade it before installing Mobile"
     },
     {
       "key": "synopackageland/SynoPkgGopeed",
