@@ -1,6 +1,29 @@
 {
-	"archivedAt": "2026-12-07T03:26:55.932Z",
+	"archivedAt": "2026-12-07T10:41:24.219Z",
 	"discussions": [
+		{
+			"id": "D_kwDOVLwbas4Ar1-g",
+			"number": 46,
+			"title": "Syno Package Land on Synology Routers?",
+			"body": "I'd love to setup remote access to my Synology router, using the Syno Connect Center. Can it be installed on my Synology Router?",
+			"createdAt": "2026-12-07T10:40:52Z",
+			"updatedAt": "2026-12-07T10:40:52Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "guinnsquirrel",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/122010611?u=8082f92913b064e6297b93fd74cbe95a5da76a32&v=4",
+				"url": "https://github.com/guinnsquirrel"
+			},
+			"category": {
+				"id": "DIC_kwDOVLwbas4DIkxR",
+				"name": "General",
+				"slug": "general",
+				"emojiHTML": "<div>💬</div>"
+			},
+			"comments": {
+				"totalCount": 0
+			}
+		},
 		{
 			"id": "D_kwDOVLwbas4AreK3",
 			"number": 45,
