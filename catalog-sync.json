@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T07:41:51.629Z",
+  "syncedAt": "2026-12-13T00:02:30.888Z",
   "catalogRepository": "synopackageland/catalog",
   "mode": "archive-only",
   "pendingCategories": [
@@ -101,11 +101,11 @@
     },
     {
       "key": "synopackageland/SynoPkgConnect",
-      "version": "0.1.0-0194",
+      "version": "0.1.0-0195",
       "name": "Connect",
       "official": true,
       "category": "connect",
-      "notes": "- Connect keeps serving DSM and native app paths after local HTTPS certificate renewal or replacement, including self-signed and private-CA certificates. Existing own domains recover on upgrade\n- Connect now supports DSM 7.1.1 and later; the phone page and connection guide move to Syno Connect Mobile for DSM 7.2 and later\n- Install Syno Connect Mobile to use /m. Remove the old Home Screen icon and add /m again. You may need to add your NAS devices again"
+      "notes": "- Apps and DSM opened through Cloudflare or Tailscale now receive the visitor's real address in X-Real-IP, instead of 127.0.0.1\n- Sign-ins made through Connect before this upgrade sign out once; sign in again"
     },
     {
       "key": "synopackageland/SynoPkgConnectMobile",
