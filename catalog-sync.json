@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T05:02:04.262Z",
+  "syncedAt": "2026-12-14T22:29:35.329Z",
   "catalogRepository": "synopackageland/catalog",
   "mode": "archive-only",
   "pendingCategories": [
@@ -93,27 +93,27 @@
   "packages": [
     {
       "key": "synopackageland/SynoReclaim",
-      "version": "0.1.1-1678",
+      "version": "0.1.1-1679",
       "name": "Reclaim",
       "official": true,
       "category": "reclaim",
-      "notes": "- When several groups would remove a copy you chose to keep, the “Unable to start” dialog now names them all at once, so one click takes them all out of the list"
+      "notes": "- Duplicate analysis reads less metadata. The default Gentle mode yields on busy disks and shows elapsed time"
     },
     {
       "key": "synopackageland/SynoPkgConnect",
-      "version": "0.1.0-0196",
+      "version": "0.1.0-0197",
       "name": "Connect",
       "official": true,
       "category": "connect",
-      "notes": "- Sign-in checks that use cached keys no longer stall while Cloudflare Access refreshes its keys"
+      "notes": "- App URLs: every row has a selection box (dimmed where an App cannot be picked), rows line up, and opening an App from the DSM menu no longer leaves a blue outline\n- An uninstalled App now leaves App URLs once Syno Connect Center has removed its address. If that fails, the row shows Needs cleanup with a Clear button. Rows left by earlier versions clear after this upgrade"
     },
     {
       "key": "synopackageland/SynoPkgConnectMobile",
-      "version": "0.1.0-0001",
+      "version": "0.1.0-0004",
       "name": "SynoPkgConnectMobile",
       "official": true,
       "category": "synopkgconnectmobile",
-      "notes": "- On DSM 7.2 or later, open /m on your phone, scan a QR code or add the page to the Home Screen. If you use Connect, upgrade it before installing Mobile"
+      "notes": "- The Add to Home Screen card on /m says Syno DSM instead of Package Land, and an icon added on an iPhone is named Syno DSM"
     },
     {
       "key": "synopackageland/SynoPkgGopeed",
